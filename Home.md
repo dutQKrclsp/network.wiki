@@ -1,6 +1,6 @@
 Cisco Packet Tracer를 활용하여 네트워크를 설계, 구현, 및 검증하는 과정을 기록하고, 이를 통해 네트워크 통신의 기본 원리를 이해하고 실습 능력을 향상시키는 것을 목표로 했습니다.
 ## # 패킷트레이서를 활용한 네트워크 구성
-![image](https://github.com/user-attachments/assets/d3694895-3d36-47c3-b44c-8e2778779e9d)
+![image](https://github.com/user-attachments/assets/07ce5918-ac27-4ce8-be8a-0291ae66d59e)
 ![image](https://github.com/user-attachments/assets/c565953c-b578-44d7-bb5f-a77fbf489763)
 ![image](https://github.com/user-attachments/assets/ca5f6738-26df-41fc-8c12-7f6937baccc6)
 ![image](https://github.com/user-attachments/assets/64355245-4191-4dbe-b33b-298fad8e1b1d)
