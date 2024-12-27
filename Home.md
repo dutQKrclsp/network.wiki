@@ -6,9 +6,10 @@
 ![image](https://github.com/user-attachments/assets/1fce637a-448a-4e07-b1f4-609d4f4d5dd7)
 ![image](https://github.com/user-attachments/assets/8952ffc3-bc13-422f-a7bf-584b99535870)
 ![image](https://github.com/user-attachments/assets/77b1a376-73bb-47e2-84ed-b51af668f241)
-# 텔넷 설정
+# 원격으로 장비를 관리하고 구성하기 위한 텔넷 설정
 ![image](https://github.com/user-attachments/assets/cf579dab-27d8-40d5-a328-eaa1535603d7)
 ![image](https://github.com/user-attachments/assets/6b15858c-1134-4bb4-9e60-f60db62a156e)
+# 다양한 네트워크를 효율적으로 연결하고 데이터가 최적의 경로를 통해 전달되도록 하기 위한 프로토콜 설정
 ![image](https://github.com/user-attachments/assets/d2c57c1d-76ff-48dd-8a36-df6443108a36)
 ![image](https://github.com/user-attachments/assets/9d034274-d894-4507-bb49-c35fa524302f)
 ![image](https://github.com/user-attachments/assets/7e87d800-93eb-488a-9f72-fc4605e54bfd)
