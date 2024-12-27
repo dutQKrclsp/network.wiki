@@ -1,4 +1,4 @@
-
+# 패킷트레이서를 활용한 네트워크 구성
 ![image](https://github.com/user-attachments/assets/d3694895-3d36-47c3-b44c-8e2778779e9d)
 ![image](https://github.com/user-attachments/assets/c565953c-b578-44d7-bb5f-a77fbf489763)
 ![image](https://github.com/user-attachments/assets/ca5f6738-26df-41fc-8c12-7f6937baccc6)
@@ -6,6 +6,7 @@
 ![image](https://github.com/user-attachments/assets/1fce637a-448a-4e07-b1f4-609d4f4d5dd7)
 ![image](https://github.com/user-attachments/assets/8952ffc3-bc13-422f-a7bf-584b99535870)
 ![image](https://github.com/user-attachments/assets/77b1a376-73bb-47e2-84ed-b51af668f241)
+# 텔넷 설정
 ![image](https://github.com/user-attachments/assets/cf579dab-27d8-40d5-a328-eaa1535603d7)
 ![image](https://github.com/user-attachments/assets/6b15858c-1134-4bb4-9e60-f60db62a156e)
 ![image](https://github.com/user-attachments/assets/d2c57c1d-76ff-48dd-8a36-df6443108a36)
